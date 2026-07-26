@@ -1,0 +1,6 @@
+{
+  "max_requests_per_minute": 120,
+  "burst_capacity": 25,
+  "cooldown_seconds": 30,
+  "retry_after_header": true
+}
